@@ -55,4 +55,10 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+
+
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.9.0")
+    val koin_version = "4.0.0" // Use the latest stable version
+    implementation("io.insert-koin:koin-androidx-compose:$koin_version")
+
 }
